@@ -5,7 +5,6 @@ import "fmt"
 type ConfigItem struct {
 	Key string
 	Value interface{}
-
 	IsSet bool
 
 }
